@@ -25,7 +25,7 @@ export default function BookList() {
                   <p>{b.description}</p>
                   {/* genres */}
                   <div className="flex flex-wrap">
-                    {b.categories.map((c) => (
+                    {b.categories?.map((c) => (
                       <span
                         key={c}
                         className="mx-1 my-1 text-white rounded-full px-2 py-1 text-sm bg-blue-500">

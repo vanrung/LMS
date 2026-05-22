@@ -4,19 +4,49 @@
       "id": "1",
       "title": "Eloquent javascript",
       "description": "Best JS book",
-      "categories": ["Javascript", "Programming"]
+      "categories": [
+        "Javascript",
+        "Programming"
+      ]
     },
     {
       "id": "2",
       "title": "Laravel from scratch",
       "description": "Best PHP framework book",
-      "categories": ["PHP", "Programming", "Laravel"]
+      "categories": [
+        "PHP",
+        "Programming",
+        "Laravel"
+      ]
     },
     {
       "id": "3",
       "title": "React Basic",
       "description": "Best JS Library book",
-      "categories": ["React", "Programming", "Javascript"]
+      "categories": [
+        "React",
+        "Programming",
+        "Javascript"
+      ]
+    },
+    {
+      "title": "How to code",
+      "description": "so good",
+      "categories": [
+        "python",
+        "java"
+      ],
+      "id": "oInFjCXaHJ0"
+    },
+    {
+      "title": "hello",
+      "description": "sdf",
+      "categories": [
+        "sdfsdf",
+        "sdfsdf",
+        "sdfsf"
+      ],
+      "id": "xZjPtGZuE6U"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
