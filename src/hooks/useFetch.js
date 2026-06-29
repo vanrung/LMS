@@ -10,14 +10,13 @@ function useFetch(url, method = "GET") {
     let abortController = new AbortController();
     let signal = abortController.signal;
 
-    let option = {
+    let options = {
       signal,
       method,
     };
-
     setLoading(true);
     let fetchData = () => {
-      fetch(url, option)
+      fetch(url, options)
         .then((res) => {
           if (!res.ok) {
             throw Error("something went wrong");
@@ -33,11 +32,10 @@ function useFetch(url, method = "GET") {
           setError(e.message);
         });
     };
-
     if (method === "POST" && postData) {
-      option = {
-        ...option,
-        header: {
+      options = {
+        ...options,
+        headers: {
           "Content-Type": "application/json",
         },
         body: JSON.stringify(postData),

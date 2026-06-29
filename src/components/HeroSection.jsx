@@ -1,14 +1,26 @@
-import React from 'react'
+import React from 'react';
 
 export default function HeroSection() {
   return (
-        // hero section
-      <div className="bg-linear-to-r from-green-300 via-blue-500 to-purple-600 h-48 flex justify-center items-center">
-        <div className="text-center space-y-2">
-          <h1 className="text-white text-2xl font-bold">Welcome from Library</h1>
-          <p className="text-white">Discover your next great read</p>
+    <div className='px-10 pt-10 max-w-180 sm:px-5 sm:pt-6 mx-auto'>
+      {/* Gradient border panel */}
+      <div className='rounded-[18px] p-[1.5px] bg-linear-to-br from-indigo-500 via-purple-500 to-cyan-400 text-center'>
+        <div className='rounded-2xl bg-white dark:bg-[#1A1A1D] px-10 py-10 sm:px-7 sm:py-7'>
+          <p className='text-[11px] font-medium tracking-[0.14em] uppercase text-indigo-500 mb-3'>
+            Your library
+          </p>
+
+          <h1
+            className='font-semibold leading-tight mb-3 text-zinc-900 dark:text-zinc-100'
+            style={{ fontSize: 'clamp(28px, 4vw, 40px)' }}>
+            Welcome from Library
+          </h1>
+
+          <p className='text-[15px] leading-relaxed text-zinc-400 max-auto m-0 '>
+            Discover your next great read
+          </p>
         </div>
       </div>
-  )
+    </div>
+  );
 }
-
