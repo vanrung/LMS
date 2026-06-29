@@ -3,72 +3,13 @@ import useTheme from '../hooks/useTheme';
 import useFirestore from '../hooks/useFirestore';
 import NoteForm from '../components/NoteForm';
 import NoteList from '../components/NoteList';
-
-function GradientBorder({
-  children,
-  pill = false,
-  circle = false,
-  className = '',
-}) {
-  const radius = circle
-    ? 'rounded-full'
-    : pill
-      ? 'rounded-full'
-      : 'rounded-[14px]';
-  const innerRadius = circle
-    ? 'rounded-full'
-    : pill
-      ? 'rounded-full'
-      : 'rounded-[12.5px]';
-  const padding = circle ? 'p-[2px]' : 'p-[1.5px]';
-
-  return (
-    <div
-      className={`${radius} ${padding} ${className} transition-all duration-200`}
-      style={{
-        background:
-          'linear-gradient(135deg,rgba(59,91,219,.35) 0%,rgba(139,92,246,.35) 50%,rgba(6,182,212,.35) 100%)',
-      }}
-      onMouseEnter={(e) => {
-        e.currentTarget.style.background =
-          'linear-gradient(135deg,#3B5BDB 0%,#8B5CF6 50%,#06B6D4 100%)';
-      }}
-      onMouseLeave={(e) => {
-        e.currentTarget.style.background =
-          'linear-gradient(135deg,rgba(59,91,219,.35) 0%,rgba(139,92,246,.35) 50%,rgba(6,182,212,.35) 100%)';
-      }}>
-      <div
-        className={`${innerRadius} h-full`}
-        style={{ background: 'var(--surface, #fff)' }}>
-        {children}
-      </div>
-    </div>
-  );
-}
+import GradientBorder from '../components/GradientBorder';
 
 export default function BookDetail() {
   let { id } = useParams();
   let { getDocument } = useFirestore();
   let { error, loading, data: book } = getDocument('books', id);
-  let { isDark } = useTheme();
-
-  const cssVars = isDark
-    ? {
-        '--bg': '#121214',
-        '--surface': '#1A1A1D',
-        '--ink': '#F4F4F5',
-        '--ink-soft': '#8A8A92',
-        '--border': '#2A2A2E',
-        '--accent': '#3B5BDB',
-      }
-    : {
-        '--bg': '#FAFAFA',
-        '--surface': '#FFFFFF',
-        '--ink': '#18181B',
-        '--ink-soft': '#8A8A8E',
-        '--border': '#E5E5E7',
-        '--accent': '#3B5BDB',
-      };
+  let { isDark, cssVars } = useTheme();
 
   return (
     <div

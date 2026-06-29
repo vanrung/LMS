@@ -1,6 +1,9 @@
 import React from 'react';
+import useTheme from '../hooks/useTheme';
+import GradientBorder from './GradientBorder';
 
 export default function HeroSection() {
+  const { isDark, cssVars } = useTheme();
   return (
     <div className='px-10 pt-10 max-w-180 sm:px-5 sm:pt-6 mx-auto'>
       {/* Gradient border panel */}

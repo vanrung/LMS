@@ -48,6 +48,10 @@ export default function index() {
           path: '/login',
           element: !isAuthenticated ? <Login /> : <Navigate to='/' />,
         },
+        {
+          path: '/adminDashboard',
+          element: !isAuthenticated ? <Login /> : <Navigate to='/' />,
+        },
       ],
     },
   ]);

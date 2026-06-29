@@ -1,4 +1,4 @@
-import { createContext, useReducer } from 'react';
+import { createContext, useReducer, useEffect } from 'react';
 
 const ThemeContext = createContext();
 
@@ -19,6 +19,14 @@ const ThemeContextProvider = ({ children }) => {
   };
 
   const isDark = state.theme === 'dark';
+
+  useEffect(() => {
+    if (isDark) {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+  }, [isDark]);
 
   return (
     <ThemeContext.Provider value={{ ...state, changeTheme, isDark }}>

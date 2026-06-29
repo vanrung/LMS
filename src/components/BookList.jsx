@@ -86,7 +86,7 @@ export default function BookList() {
                       <img
                         src={b.cover}
                         alt={b.title}
-                        className='w-full h-32 object-cover'
+                        className='w-[80%] object-cover'
                       />
                     ) : (
                       <span className='text-4xl'>📖</span>
