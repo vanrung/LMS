@@ -1,19 +1,16 @@
 @import 'tailwindcss';
 
-/* Light mode defaults */
 :root {
-  --bg: #fafafa;
+  --bg: #ffffff;
   --surface: #ffffff;
   --ink: #18181b;
   --ink-soft: #8a8a8e;
   --border: #e5e5e7;
   --accent: #3b5bdb;
 }
-
-/* Dark mode overrides automatically applied when .dark is on html */
 .dark {
-  --bg: #121214;
-  --surface: #1a1a1d;
+  --bg: #000000;
+  --surface: #000000;
   --ink: #f4f4f5;
   --ink-soft: #8a8a92;
   --border: #2a2a2e;

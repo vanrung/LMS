@@ -4,10 +4,13 @@ import { useParams } from 'react-router-dom';
 import moment from 'moment';
 import deleteIcon from '../assets/delete.svg';
 import editIcon from '../assets/edit.svg';
+import editIconWhite from '../assets/editIconWhite.svg';
 import NoteForm from '../components/NoteForm';
 import GradientBorder from './GradientBorder';
+import useTheme from '../hooks/useTheme';
 
 export default function NoteList() {
+  const { isDark } = useTheme();
   let { id } = useParams();
   let { getCollection, deleteDocument } = useFirestore();
   let {
@@ -64,7 +67,11 @@ export default function NoteList() {
                 onMouseLeave={(e) => {
                   e.currentTarget.style.background = 'transparent';
                 }}>
-                <img src={editIcon} alt='edit' className='size-4' />
+                <img
+                  src={isDark ? editIconWhite : editIcon}
+                  alt='edit'
+                  className='size-6'
+                />
               </button>
               <button
                 type='button'
@@ -77,7 +84,7 @@ export default function NoteList() {
                 onMouseLeave={(e) => {
                   e.currentTarget.style.background = 'transparent';
                 }}>
-                <img src={deleteIcon} alt='delete' className='size-4' />
+                <img src={deleteIcon} alt='delete' className='size-6' />
               </button>
             </div>
           </div>

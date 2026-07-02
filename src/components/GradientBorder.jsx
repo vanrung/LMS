@@ -17,17 +17,21 @@ export default function GradientBorder({
     : pill
       ? 'rounded-full'
       : 'rounded-[14px]';
+
   const innerRadius = circle
     ? 'rounded-full'
     : pill
       ? 'rounded-full'
       : 'rounded-[12.5px]';
+
   const padding = circle ? 'p-[2px]' : 'p-[1.5px]';
 
   return (
     <div
-      className={`${radius} ${padding} ${className} transition-all duration-200`}
-      style={{ background: GRADIENT_IDLE }}
+      className={`${radius} ${padding} ${className} transition-all duration-200 overflow-hidden`}
+      style={{
+        background: GRADIENT_IDLE,
+      }}
       onMouseEnter={(e) => {
         e.currentTarget.style.background = GRADIENT_HOVER;
       }}
@@ -35,8 +39,10 @@ export default function GradientBorder({
         e.currentTarget.style.background = GRADIENT_IDLE;
       }}>
       <div
-        className={`${innerRadius} h-full`}
-        style={{ background: 'var(--surface, #fff)' }}>
+        className={`${innerRadius} h-full w-full overflow-hidden`}
+        style={{
+          background: 'var(--surface, transparent)',
+        }}>
         {children}
       </div>
     </div>

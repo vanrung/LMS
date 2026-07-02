@@ -13,6 +13,7 @@ export default function BookDetail() {
 
   return (
     <div
+      className='mt-15'
       style={{
         ...cssVars,
         fontFamily: "'Inter', sans-serif",

@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import useTheme from '../hooks/useTheme';
 import deleteIcon from '../assets/delete.svg';
 import editIcon from '../assets/edit.svg';
+import editIconWhite from '../assets/editIconWhite.svg';
 import useFirestore from '../hooks/useFirestore';
 import { AuthContext } from '../contexts/AuthContext';
 
@@ -36,7 +37,7 @@ export default function BookList() {
   let { isDark } = useTheme();
 
   return (
-    <div>
+    <div className='w-full max-w-6xl mx-auto px-4 md:px-6 py-6'>
       {/* Loading skeletons */}
       {loading && (
         <div className='grid grid-cols-2 md:grid-cols-4 gap-5 my-4'>
@@ -131,7 +132,11 @@ export default function BookList() {
                             navigate(`/edit/${b.id}`);
                           }}
                           className={`flex items-center justify-center w-7 h-7 rounded-[7px] border-none cursor-pointer ${isDark ? 'bg-[#1A1A1D]' : 'bg-white'}`}>
-                          <img src={editIcon} alt='edit' className='w-4 h-4' />
+                          <img
+                            src={isDark ? editIconWhite : editIcon}
+                            alt='edit'
+                            className='w-4 h-4'
+                          />
                         </button>
                       </div>
 

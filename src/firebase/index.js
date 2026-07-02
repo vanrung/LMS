@@ -4,13 +4,13 @@ import { getAuth } from 'firebase/auth';
 import { getStorage } from 'firebase/storage';
 
 const firebaseConfig = {
-  apiKey: 'AIzaSyDTxZLbb7uz9DLnz4JRPs3-TF2nu43x-uk',
-  authDomain: 'project-a2f39e07-961a-4c6c-82d.firebaseapp.com',
-  projectId: 'project-a2f39e07-961a-4c6c-82d',
-  storageBucket: 'project-a2f39e07-961a-4c6c-82d.firebasestorage.app',
-  messagingSenderId: '739163570877',
-  appId: '1:739163570877:web:19b2b30977760f2f8fedd4',
-  measurementId: 'G-NSLFJDBB8S',
+  apiKey: 'AIzaSyAgfMwM6b9DTU4byi1-NWpcNNSOLm7KpRk',
+  authDomain: 'lmss-dac4a.firebaseapp.com',
+  projectId: 'lmss-dac4a',
+  storageBucket: 'lmss-dac4a.firebasestorage.app',
+  messagingSenderId: '797859609012',
+  appId: '1:797859609012:web:5df4585cfe75c61c759ae1',
+  measurementId: 'G-MZJZLTFM6W',
 };
 
 // Initialize Firebase

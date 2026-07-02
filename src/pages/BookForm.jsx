@@ -114,7 +114,7 @@ export default function Create() {
   };
 
   const inputStyle = {
-    background: 'var(--surface)',
+    background: 'var(--bg)',
     color: 'var(--ink)',
     fontFamily: "'Inter', sans-serif",
     fontSize: '13px',
@@ -127,7 +127,6 @@ export default function Create() {
         background: 'var(--bg)',
         fontFamily: "'Inter', sans-serif",
       }}>
-      {/* Container Card with subtle border and dynamic dark/light surface background */}
       <div
         className='w-full max-w-lg mx-auto p-6 rounded-2xl border transition-colors duration-200'
         style={{
@@ -159,13 +158,13 @@ export default function Create() {
               style={{ color: 'var(--ink)' }}>
               Book Title
             </label>
-            <GradientBorder className='w-full block'>
+            <GradientBorder className='w-full block overflow-hidden'>
               <input
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
                 type='text'
                 placeholder='Book Title'
-                className='w-full px-4 py-3 outline-none bg-transparent text-[13px]'
+                className='w-full px-4 py-3 outline-none bg-transparent overflow-hidden text-[13px]'
                 style={inputStyle}
               />
             </GradientBorder>
@@ -178,7 +177,7 @@ export default function Create() {
               style={{ color: 'var(--ink)' }}>
               Book Description
             </label>
-            <GradientBorder className='w-full block'>
+            <GradientBorder className='w-full block overflow-hidden'>
               <textarea
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
@@ -216,7 +215,7 @@ export default function Create() {
                   style={inputStyle}
                 />
               </GradientBorder>
-              <GradientBorder circle>
+              <GradientBorder circle overflow='hidden'>
                 <button
                   type='button'
                   onClick={addCategory}

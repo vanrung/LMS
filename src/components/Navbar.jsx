@@ -26,13 +26,12 @@ export default function Navbar() {
     navigate('/login');
   };
 
-  let { changeTheme, isDark, cssVars } = useTheme();
+  let { changeTheme, isDark } = useTheme();
 
   return (
     <nav
       className='transition-colors duration-300'
       style={{
-        ...cssVars,
         borderBottom: '1px solid var(--border)',
         background: 'var(--bg)',
         fontFamily: "'Inter', sans-serif",
